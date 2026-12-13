@@ -44,6 +44,7 @@ Fin d'un lot ou de session : réécris `docs/memory/state.md` (fait, bloquant, s
 - Dépendance : dernière stable vérifiée au registre.
 - Pas de `docker build` pour vérifier.
 - CI dans `.forgejo/workflows/`, jamais `.github/workflows/`.
+- Commits et PR : auteur `phant0mhex` (`git config user.name phant0mhex`) ; aucune ligne d'attribution (`Co-Authored-By`, `Claude-Session`, « Generated with Claude Code »).
 
 ## Permissions
 
