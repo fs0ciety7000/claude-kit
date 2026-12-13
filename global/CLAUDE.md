@@ -39,10 +39,10 @@ Fin d'un lot ou de session : réécris `docs/memory/state.md` (fait, bloquant, s
 
 ## Qualité
 
-- Lis avant d'écrire ; plus petit changement ; petits commits ; jamais `git push --force`.
-- Avant de conclure : tests, lint et build, résultats réels.
-- Dépendance : dernière stable vérifiée au registre.
-- Pas de `docker build` pour vérifier.
+- Lis avant d'écrire ; plus petit changement ; petits commits `phant0mhex <phant0mhex@proton.me>` sans attribution ;
+  jamais `git push --force`.
+- Avant de conclure : tests, lint et build (jamais `docker build`), résultats réels. Dépendance : dernière stable
+  vérifiée au registre.
 - CI dans `.forgejo/workflows/`, jamais `.github/workflows/`.
 
 ## Permissions

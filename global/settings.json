@@ -418,5 +418,9 @@
       "$defaults",
       "Never print, copy, log or send the value of a secret (API token, private key, password, environment file, network secret) anywhere, including commits, pull requests, issues and chat."
     ]
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
   }
 }
